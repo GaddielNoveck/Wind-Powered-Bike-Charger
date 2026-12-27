@@ -430,13 +430,17 @@
         "uuid": "456f3b55-acba-475b-a75d-fd0e727534a4"
       }
     ],
-    "used_designators": "#FLG1-3,#PWR1,C1-3,D1-7,J1",
+    "used_designators": "#FLG1-3,#PWR1-5,C1-5,C9-16,D1-8,F1,J1-3,L1,Q1-2,R1-11,U1",
     "variants": []
   },
   "sheets": [
     [
       "456f3b55-acba-475b-a75d-fd0e727534a4",
-      "WPBC - Charger Controller"
+      "Charge Controller Circuit"
+    ],
+    [
+      "4b24f163-1c96-408d-8fc7-a949a9007271",
+      "IC Controller"
     ]
   ],
   "text_variables": {},
